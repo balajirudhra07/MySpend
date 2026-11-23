@@ -1,0 +1,6 @@
+{
+  "name": "MySpend",
+  "description": "Personal expense tracker for daily spending, smart shop recognition, category budgets, and detailed reports in Indian Rupees (₹).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
